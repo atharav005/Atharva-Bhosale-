@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.activity-heatmap .react-calendar-heatmap {
+  width: 100%;
+}
+
+.activity-heatmap .react-calendar-heatmap text {
+  fill: #94a3b8;
+  font-size: 10px;
+}
+
+.activity-heatmap .react-calendar-heatmap .color-empty {
+  fill: #334155;
+}
+
+.activity-heatmap .react-calendar-heatmap .color-scale-1 {
+  fill: #0e4429;
+}
+
+.activity-heatmap .react-calendar-heatmap .color-scale-2 {
+  fill: #006d32;
+}
+
+.activity-heatmap .react-calendar-heatmap .color-scale-3 {
+  fill: #26a641;
+}
+
+.activity-heatmap .react-calendar-heatmap .color-scale-4 {
+  fill: #39d353;
+}
+
+.activity-heatmap .react-calendar-heatmap rect {
+  rx: 2;
+}
